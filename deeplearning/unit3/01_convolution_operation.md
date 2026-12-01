@@ -127,15 +127,3 @@ print("Total params:", sum(p.numel() for p in conv.parameters()))  # 2432
 * **Channel Matching Rule:** Each filter in a Conv layer must span the **full depth $C_{\text{in}}$** of the input tensor, collapsing all input channels into 1 output channel per filter.
 * **Parameter Count Formula:** $\text{Params} = (k_H \cdot k_W \cdot C_{\text{in}} + 1) \cdot C_{\text{out}}$ (independent of image $H, W$).
 * **Output Depth:** Equals the **number of filters ($C_{\text{out}}$)** chosen for that layer.
-
----
-
-## 6. Active Learning Questions
-
-1. **Conceptual:** Why do deep learning frameworks like PyTorch and TensorFlow use cross-correlation instead of strict mathematical convolution, and why doesn't this hurt model performance?
-2. **Conceptual:** Explain why the total number of trainable parameters in a `Conv2d` layer does *not* change if you increase the input image resolution from $64 \times 64$ to $512 \times 512$, while keeping the layer configuration identical.
-3. **Conceptual:** A single $3 \times 3$ filter slides across an RGB image ($C_{\text{in}} = 3$). Why is the output of that single filter a **2D matrix** (1 channel) rather than a 3D volume?
-4. **Practical / Problem-Solving:** You pass a feature map of shape $64 \times 64 \times 16$ (Height $\times$ Width $\times$ Channels) into a convolutional layer containing $48$ filters of size $3 \times 3$ (with bias enabled, stride $= 1$, no padding).
-   - (a) What is the exact shape of a **single** filter tensor?
-   - (b) Calculate the **total number of trainable parameters** in this layer.
-   - (c) What will be the output tensor's depth (number of channels)?
