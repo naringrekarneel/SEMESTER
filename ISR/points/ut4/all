@@ -1,0 +1,32 @@
+components:
+search box, search button, suggestions, filters, sorting, query refinement tool, result preview
+
+principles:
+simplicity, clarity, autocomplete, spelling correction, filters, feedback, transparency,consistency, accessibility, responsive design, error tolerance
+
+*******************************************
+
+important behavioral signals:
+clicks, dwell time, query reformation, scrolling, search abondonment, repeated searches, session duration
+
+how it improves:
+ranking improvement, query understanding, personalization, query suggestions, detecting poor search results
+
+*******************************************
+
+Information Used for User Modeling:
+search history, dwell time, user preferences, context, demographic
+
+types of user models:
+static user model, dynamic user model,short term user model, long term user model
+
+how personalization works:
+collect user information, build user model, personalize ranking, present personalized results
+
+***********************************************
+
+Trust and Transparency in Search Results:
+explainability in search, source information, ranking transparency,
+
+important principles:
+source info, explainability, ranking transparency, evidence, clear uncertainity
