@@ -1,0 +1,68 @@
+Search Engine Architecture:
+webcrawler, indexing, query processing, ranking, search results display
+
+*******************************************
+
+Architecture of a Web Crawler:
+seed urls, url frontier/queue, url schedular, downloader, parser, duplicate elimination
+
+crawling strategies:
+breadth first crawling, depth first crawling, priority based crawling, focused crawling
+
+challenges:
+vast scale of web, duplicate content, dynamic content, spider traps, server load, content chrun, access barrier
+
+*******************************************
+
+PageRank and HITS Algorithms:
+key stages:
+graph extraction, matrix construction, iterative score propagation, verctor normalization
+
+working:
+graph initialization, iterative propagation, normalization, convergence check, output generation, result integration
+
+*******************************************
+
+web content mining: types : unstructured text, multimedia data, semistructured/structured data
+working:
+data collection, data extraction, preprocessing, pattern discovery, knowledge output
+
+web structure mining (inter and intra page structure):
+graph modeling, link extraction, graph analysis, ranking, authority rank
+
+web usasage mining
+types : web server logs, client side clickstreams, session&cookies, user account profiles
+working : data collection, data cleaning, user&session identification, pattern discovery, pattern analysis
+
+*******************************************
+
+seo 
+working : web crawling, indexing, ranking algo, serp presentation
+signals : keywords, backlinks, content quality, metadata
+
+*******************************************
+
+web spam (k c l h d d )
+types : keyword stuffing, cloaking, link spam, hidden text and links, duplicate pages
+techniques to detect : content analysis, link graph analysis, machine learning, behavioral analysis, manual quality audits
+technique to prevent: algo filtering, link devaluation, canonicalization, portals & alerts, community reporting channels
+
+*******************************************
+
+misinformation retrieval detection
+working : query formation, multi source crawling, candidate filtering, evidence collection
+misinformation detection : claim extraction, source reputation eval, evidence verify and stance detect, content and style analysis, classification label op
+key tech to identify unreliable info : fast check database, nlp and stance detection, ml and dl classifiers, source credibility and provenance analysis, evidence based retrieval, multimedia and deepfake verification
+challenges : high info velocity, massive scale and modality breadth, context dependent, breaking new prob, adversa gen ai, algo bias, multilingual disparities
+
+*******************************************
+
+privacy aware search
+major threats : identify disclosure, query disclosure, location tracking, search history profiling, data leak
+anonymization tech : data masking, generalization, suppression, pseudonymization, differential privacy
+working : query submit, query processing, anonymization, search exe & retrie, result delivery
+
+*******************************************
+
+fair ranking
+working : input, retrie candidate, relevance scoring, fairnaess eval, re ranking, final result
