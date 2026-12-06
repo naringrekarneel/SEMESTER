@@ -1,0 +1,47 @@
+query expansion
+tech : synonym base, thesaurus based, relevance feedback, pseudo relevacne feedback, user search history, ontology based, semantic 
+pros : improve recall, handles vocabulary mismatch, improves search result, helps ambigous queries, reduces user effort, useful in specialized domains
+cons : query drift, reduced precision, ambuigiuity, computational cost, knowledge resources, incorrect expansion term
+process : user query, analyze query terms, find related terms, expanded query, search system, retreived doc
+
+*******************************************
+
+relevance feedback
+types : explicit, implicit, pseudo
+rochio working : submit query, retrie doc, collect feedback, calc relevant doc centroid, cal no relevaant doc centroid, modify the query, perform search again
+pros : improve precision, recall, resolves vocabulary mismatch, understands user intent, reduces irrelevant results, provides personalized search
+cons : requires user feedback, query drift, not ideal for short queries, assusmes vector representation, quality depends on feedback
+
+*******************************************
+
+query optimization
+tech : query expansion, stop word removal, stemming, lemmatization, spell correction, relevacne feedback, query term weighting, boolean query optimization, phrase searching, index optimization
+working : stop word remove, normalize term, expand term, apply term weighting, search inverted index, rank results
+pro : reduce search time, red compute cost, impr precision, impr recall, red irrelevant result
+
+*******************************************
+
+pattern queries
+types : wildcard , reg ex, fuzzy, structural queries, keyword queries
+
+*******************************************
+
+clir
+architecture : user query, query processing, lang identify, query translation, target lang query, search index, retrieve doc, rank relevant result, result to user
+tech : machine translation, dictionary based translation, multilingual ontology, neural translation
+
+*******************************************
+
+conversational search
+characteristics: context awareness, natural lang interaction, multi turn interaction, intent understanding , clarification, 
+working : user query, analyse query, use conversation history, reformulate query, retrie info, generate response
+
+*******************************************
+
+voice based search
+architecture : user speech, speech capture, speech to text , query processing, info retrie, ranking, response gen, user response
+
+*******************************************
+
+question answering 
+architecture : question input, question processing, question classification, query reformulation, info retriev, candidate answer extraction, answer ranking, ans gen
