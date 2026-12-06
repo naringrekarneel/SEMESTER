@@ -1,0 +1,11 @@
+important user centric factors:
+user satisfaction, task success, search time, user effort, click behaviour, search satisfaction
+
+user centric eval methods:
+user servey, user interview, a/b testing, log analysis, think aloud metrics
+
+eval metrics:
+task success rate, search time, no of queries, click count, session duration, abandonment rate, query reformation rate
+
+advantages:
+measure real user exp, identifies usability problems, measure task completion, helps improve search ui
