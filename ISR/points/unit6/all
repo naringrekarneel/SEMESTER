@@ -1,0 +1,53 @@
+federated search & source selection
+process : user query, source selection, query distribution, result retrieval, result merging, unified list
+tech : database selection, query routing, collection statistics, result merging, rank aggregation[cite: 1, 2]
+
+multimedia retrieval
+image retrieval (cbir) : color histogram, texture analysis, shape analysis, cnn / deep embeddings
+audio retrieval : pitch, frequency & amplitude, mfcc (mel-frequency cepstral coefficients), audio fingerprinting
+video retrieval : shot detection, keyframe extraction, object / action detection, speech recognition (asr)
+comparison : input media, core features, processing, example[cite: 3, 4, 5, 6]
+
+knowledge graphs & semantic search
+kg components : node (entity), edge (relationship), attribute (property)
+process : user query -> query understanding (intent/ner) -> semantic representation (embeddings/kg) -> similarity matching -> ranking
+tech : nlp & transformers, word / sentence embeddings, knowledge graphs, named entity recognition (ner)[cite: 7, 8, 9]
+
+rag (retrieval-augmented generation)
+process : user query, query embedding, information retrieval, context extraction, context augmentation, response generation
+components : knowledge base, embedding model, vector database, retriever, prompt template, llm[cite: 10, 11, 12]
+
+ai-powered search
+process : user query, nlp & query understanding, hybrid retrieval, ai ranking, results / llm answer
+tech : nlp, machine learning (ltr), deep learning / transformers, knowledge graphs, vector embeddings, large language models (llms)
+key techniques : query understanding, semantic search, personalized search, intelligent ranking, natural language answer generation[cite: 13, 14, 15]
+
+collaborative filtering
+process : collect user-item data (ratings, clicks, buys), compute user/item similarities (cosine / pearson / svd), predict missing ratings (weighted average), recommend top items (highest predicted score)
+memory-based cf : user-based cf, item-based cf; feature : similarity computed between, core idea, stability & scalability
+model-based cf : matrix factorization / svd
+rating matrix : user-item matrix (e.g., avengers, iron man, spider-man; users a, b, c)
+formulas : cosine similarity, rating prediction formula[cite: 16, 17, 18, 19, 20]
+
+hybrid filtering
+process : user & item data -> [content-based engine / collaborative engine] -> hybrid combiner -> top-k recommendations
+types : weighted hybrid, switching hybrid, mixed hybrid, feature combination hybrid, cascade hybrid[cite: 21, 22]
+
+cars (context-aware recommender systems)
+context types : time, location, weather, device, activity, social context
+process : user preferences (history/likes) + contextual signals (time/location) -> [context analysis + recommender] -> situation-aware results
+approaches : contextual pre-filtering, contextual post-filtering, contextual modeling
+pros : higher situational relevance, adapts dynamically to changing needs, improves user engagement & satisfaction
+cons : privacy risks (continuous gps/activity tracking), context inaccuracy (noisy gps or wrong mood inference), higher algorithmic & data-collection complexity[cite: 23, 24, 25, 26]
+
+bias & fairness in search & ranking
+bias types : data bias, popularity bias, position bias, algorithmic bias, representation bias
+propagation : biased historical data -> ranking model learns skewed patterns -> biased top results -> skewed user clicks (feedback loop)
+fairness principles : equal opportunity, non-discrimination, representation, transparency, accountability
+mitigation tech : balanced & representative training data, fair ranking / re-ranking algorithms, regular bias auditing, diversity-aware ranking, human oversight (hitl)
+domains : job portals, e-commerce, news & search[cite: 27, 28, 29, 30, 31]
+
+filter bubbles & transparency
+process : user activity (clicks, watch time) -> personalization model (learns narrow profile) -> repetitive recommendations (serves similar items only) -> filter bubble (low diversity / isolation)
+reduce filter bubble : diversity-aware recommendations, user control, exploration-based recommendations, transparent explanations, multi-source exposure
+improve transparency : explainable ai (xai) (lime, shap), ranking explanations, algorithm auditing, user feedback controls, clear privacy & data policies[cite: 32, 33, 34]
