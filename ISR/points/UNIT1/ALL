@@ -1,0 +1,38 @@
+ir system architecture & pipeline
+doc side : document collection -> document processing (tokenization, stop-word removal, stemming/lemma) -> index construction / indexing -> inverted index
+query side : user query -> query processing (tokenization, normalization)
+retrieval & output : matching / retrieval model -> ranking of documents -> search results / retrieved docs[cite: 35, 36]
+
+information retrieval (ir) vs data retrieval
+basis : meaning, data type, query, matching, result, ranking, precision, examples, main objective, evaluation
+ir : relevant info/docs, unstructured/semi-structured, natural language, relevance/similarity/keywords/meaning, partially relevant docs, ranked by relevance, exact match not required, google search/search engines, most relevant info, precision/recall/f1-score
+data retrieval : exact data/db/structured storage, structured data, formal queries (sql), exact conditions/values, exact matching records, not ranked by relevance, exact match usually required, sql (mysql/oracle/postgresql), required data/records, correctness/query execution time/completeness[cite: 37]
+
+text pre-processing in information retrieval
+process : raw text -> tokenization (individual words/tokens) -> stop-word removal (remove common words) -> stemming / lemmatization (base/normalized words) -> processed text -> information retrieval[cite: 38, 39, 40]
+
+tf-idf weighting with formula
+tf(t, d) : number of times term t appears in document d / total number of terms in document d
+idf(t) : log(n / df(t))
+tf-idf(t, d) : tf(t, d) x idf(t)[cite: 41, 42, 43, 44]
+
+SIMILARITY MEASURES
+cosine similarity, jacaard similarity, dice similarity, euclidean, manhattan distance
+
+CLUSTERING
+document clustering
+process : document collection -> text pre-processing -> document representation (tf-idf / embeddings) -> similarity measure -> clustering algorithm -> document clusters -> search / organization / recommendation
+algorithms : k-means, hierarchical, dbscan[cite: 45]
+app : search result organisation, doc org, article classfi, query clustering, duplicate detect, recommend sys, 
+
+NEURAL TEXT REPRESENTATION
+WORD EMBEDING
+word2vec vs glove vs fasttext
+vs features : main idea, approach, context, handles rare words, oov words, morphology, main architectures, typical strength
+word embeddings pipeline process : large text corpus -> text pre-processing -> neural embedding model (word2vec / glove / fasttext) -> dense word vectors -> similarity / classification -> nlp / ir applications[cite: 47]
+
+semantic similarity in ir
+methods : word embeddings (word2vec, glove, fasttext), sentence and document embeddings, transformer-based models
+importance : improves search relevance, handles synonyms, handles different word forms, improves query expansion, handles natural-language queries, improves question answering, helps document clustering[cite: 48, 49, 50, 51, 52, 53, 54]
+semantic similarity process
+process : user query -> query embedding -> compare with document vectors -> similarity score -> rank results -> relevant documents[cite: 55]
