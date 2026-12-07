@@ -1,0 +1,25 @@
+inverted index
+process : document collection -> text processing (tokenization, case folding, stop-word removal, stemming or lemmatization) -> term identification -> create postings lists -> query processing
+pros : fast searching, efficient boolean queries (and/or/not), scalable, supports ranking (tf-idf), supports phrase searching, reduces search time
+cons : storage requirement, index construction cost, updating the index, preprocessing dependency, complex implementation
+apps : search engines, digital libraries, document retrieval systems, e-commerce search, enterprise search systems, database search systems, text mining applications
+
+positional index
+process : tokenization -> assign positions -> build the index -> process the query
+pros : supports phrase queries, supports proximity searches, improves search accuracy, useful for ranking, supports advanced search operations (phrase matching, near queries)
+cons : requires more storage, index construction is more complex, updating the index requires additional processing, searching may require processing positional information
+
+index compression
+dictionary compression : string compression (shared prefix), front coding (sorted terms, shared prefix + differing suffixes)
+postings list compression : gap encoding (g1 = d1, gi = di - di-1)
+variable-byte (vb) encoding : variable number of bytes per integer; pros : simple to implement, fast encoding and decoding, good for postings lists, reduces storage requirements
+gamma encoding : bit-level encoding for positive integers (binary + length); pros : good compression for small integers, useful for gap-encoded postings, better than fixed-length encoding; cons : higher encoding/decoding compute cost than vb
+delta encoding : (heading only)
+pros : reduces storage space, improves memory utilization, reduces disk i/o, improves query processing speed, allows larger indexes in memory, makes large-scale search engines more efficient[cite: 56]
+
+hashing in information retrieval
+roles : fast term lookup, fast dictionary searching (search/insert/delete), faster index construction, duplicate detection, mapping terms to postings
+collision handling : separate chaining, linear probing, quadratic probing
+pros : fast lookup (~o(1)), fast insertion, efficient dictionary management, fast duplicate detection, simple implementation, useful during index construction
+cons : collisions can occur, poor hash function causes collisions, additional memory required, does not maintain sorted order, resizing required, less suitable for ordered traversal
+
